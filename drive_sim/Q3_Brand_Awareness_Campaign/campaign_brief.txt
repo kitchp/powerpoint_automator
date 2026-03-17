@@ -1,0 +1,12 @@
+Campaign Name: Q3 Brand Awareness Campaign
+Flight dates: 2025-07-01 to 2025-08-31
+Budget: $95,000
+Audience: Adults 18-44, interest-based lookalikes
+Objective: Increase unaided brand awareness and consideration
+Strategy: Multi-channel video + static retargeting sequence
+Partners: Meta, YouTube, TikTok, Nielsen
+KPIs: Reach, CTR, Awareness Lift, Consideration Lift
+Learning Agenda:
+1) Which channels drove the strongest efficiency and scale?
+2) Which audience cohorts showed the strongest lift?
+3) What should we optimize in the next flight?
